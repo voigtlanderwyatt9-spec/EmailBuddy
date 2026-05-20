@@ -1,0 +1,2 @@
+# EmailBuddy
+Created with CodeSandbox
